@@ -1,0 +1,7 @@
+[
+  {"title": "Junior Data Analyst", "majors": ["Information Technology", "Computer Science"], "skills": ["Python", "SQL", "Power BI"], "min_years": 0},
+  {"title": "Business Intelligence Analyst", "majors": ["Information Technology", "Business"], "skills": ["SQL", "Power BI", "Excel"], "min_years": 0},
+  {"title": "Junior AI Engineer", "majors": ["Computer Science", "Information Technology"], "skills": ["Python", "Machine Learning", "TensorFlow"], "min_years": 1},
+  {"title": "Cybersecurity Analyst", "majors": ["Cybersecurity", "Information Technology"], "skills": ["Networking", "Linux", "Security"], "min_years": 0},
+  {"title": "Software Developer", "majors": ["Computer Science", "Information Technology"], "skills": ["Python", "Java", "Git"], "min_years": 1}
+]
